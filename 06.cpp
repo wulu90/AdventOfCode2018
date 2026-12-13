@@ -1,6 +1,5 @@
 #include <algorithm>
 #include <charconv>
-#include <cstddef>
 #include <fstream>
 #include <limits>
 #include <print>
@@ -9,7 +8,7 @@
 #include <vector>
 using namespace std;
 
-void part1() {
+void part1_2() {
     ifstream input{"input/input06"};
     vector<pair<int, int>> coord_vec;
     for (string line; getline(input, line);) {
@@ -59,9 +58,25 @@ void part1() {
     }
 
     println("{}", max_cloest);
+
+    int all_less10000=0;
+    // 200= 10000/50, 50 is input size
+    for(int i=(min_x+max_x)/2-200;i<=(min_x+max_x)/2+200;++i){
+        for(int j=(min_y+max_y)/2-200;j<=(min_y+max_y)/2+200;++j){
+            int dist_sum=0;
+            for(auto [x,y]:coord_vec){
+                dist_sum+=abs(x-i)+abs(y-j);
+            }
+            if(dist_sum<10000){
+                ++all_less10000;
+            }
+        }
+    }
+    println("{}", all_less10000);
+
 }
 
 int main() {
-    part1();
+    part1_2();
     return 0;
 }
