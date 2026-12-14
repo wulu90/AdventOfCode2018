@@ -12,8 +12,7 @@
         "CMAKE_CUDA_STANDARD": "20",
         "CMAKE_CXX_STANDARD": "26",
         "CMAKE_CUDA_ARCHITECTURES": "61",
-        "CMAKE_CUDA_HOST_COMPILER": "clang++",
-        "CMAKE_CXX_FLAGS": "-stdlib=libc++"
+        "CMAKE_CUDA_HOST_COMPILER": "clang++"
       }
     },
     {

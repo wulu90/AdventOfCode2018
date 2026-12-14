@@ -1,8 +1,11 @@
 BasedOnStyle: LLVM
 AlignConsecutiveAssignments: true
 # AlignConsecutiveBitFields: true
+AlignConsecutiveShortCaseStatements:
+  Enabled: true
 AlignTrailingComments: true
 AllowShortBlocksOnASingleLine: Empty
+AllowShortCaseLabelsOnASingleLine: true
 AllowShortFunctionsOnASingleLine: Inline
 BreakConstructorInitializers: BeforeColon
 BreakInheritanceList: AfterColon
